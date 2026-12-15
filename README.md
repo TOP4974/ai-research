@@ -4,19 +4,23 @@ Prototype and research project utilizing OpenAI API and LLM workflows
 AI & LLM Application Prototype
 
 Overview
+
 This repository is created to develop, test, and document workflows and prototypes powered by Large Language Models (LLMs) and ChatGPT.
 
 Objectives
+
 • Explore prompt engineering techniques and response evaluation workflows
 • Build and test automated text summarization and Q&A prototypes
 • Document experiments, scripts, and usage guidelines for LLM integration
 
 Tech Stack
+
 • Languages: Python, JavaScript
 • AI & APIs: OpenAI API, ChatGPT
 • Tools: Git, GitHub
 
 Project Status
+
 • [x] Initialize public repository and documentation
 • [ ] Set up development environment and API integration
 • [ ] Implement core prototype features
