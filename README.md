@@ -1,9 +1,11 @@
 AI & LLM Application Prototype
 
 
+
 Overview
 
 This repository is created to develop, test, and document workflows and prototypes powered by Large Language Models (LLMs) and ChatGPT.
+
 
 
 Objectives
@@ -15,6 +17,7 @@ Objectives
 • Document experiments, scripts, and usage guidelines for LLM integration
 
 
+
 Tech Stack
 
 • Languages: Python, JavaScript
@@ -22,6 +25,7 @@ Tech Stack
 • AI & APIs: OpenAI API, ChatGPT
 
 • Tools: Git, GitHub
+
 
 
 Project Status
